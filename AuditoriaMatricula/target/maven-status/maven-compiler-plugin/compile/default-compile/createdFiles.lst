@@ -1,0 +1,5 @@
+com\auditoria\util\ConexionBD.class
+com\mycompany\auditoriamatricula\JakartaRestConfiguration.class
+com\auditoria\servlet\LoginServlet.class
+com\auditoria\servlet\FormularioServlet.class
+com\mycompany\auditoriamatricula\resources\JakartaEE10Resource.class
